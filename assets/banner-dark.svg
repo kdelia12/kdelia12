@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">evetixx</title>
+  <desc id="desc">A twilight sky with floating islands and a thin crimson flame ring behind the word evetixx, with the tagline yes i code.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#06111d"/>
+      <stop offset="0.55" stop-color="#0d2338"/>
+      <stop offset="1" stop-color="#1b4563"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="44%" r="58%">
+      <stop offset="0" stop-color="#63b4dc" stop-opacity="0.26"/>
+      <stop offset="0.55" stop-color="#2f7198" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#0d2338" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#dceffc"/>
+      <stop offset="1" stop-color="#a5cdeb"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0" stop-color="#e0566b" stop-opacity="0.15"/>
+      <stop offset="0.3" stop-color="#ff8f9c"/>
+      <stop offset="0.65" stop-color="#e0566b"/>
+      <stop offset="1" stop-color="#ff9ba7" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="island" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2d6585"/>
+      <stop offset="1" stop-color="#0f2b42"/>
+    </linearGradient>
+    <linearGradient id="islandFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a87a9" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#15354d" stop-opacity="0.12"/>
+    </linearGradient>
+    <filter id="soft" x="-15%" y="-40%" width="130%" height="180%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="glowName" x="-10%" y="-30%" width="120%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="9" flood-color="#8cc9ec" flood-opacity="0.3"/>
+    </filter>
+    <clipPath id="frame">
+      <rect width="1200" height="280" rx="22"/>
+    </clipPath>
+    <style>
+      .caret { animation: blink 1.15s steps(1, end) infinite; }
+      @keyframes blink { 0%, 45% { opacity: 1; } 50%, 95% { opacity: 0; } 100% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .caret { animation: none; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="280" fill="url(#sky)"/>
+    <rect width="1200" height="280" fill="url(#glow)"/>
+
+    <g fill="#d7edff">
+      <circle cx="92" cy="44" r="1.2" opacity="0.55"/>
+      <circle cx="160" cy="76" r="0.8" opacity="0.35"/>
+      <circle cx="238" cy="34" r="1.4" opacity="0.5"/>
+      <circle cx="318" cy="88" r="0.9" opacity="0.3"/>
+      <circle cx="408" cy="52" r="1.1" opacity="0.45"/>
+      <circle cx="488" cy="106" r="0.7" opacity="0.3"/>
+      <circle cx="562" cy="36" r="1.3" opacity="0.5"/>
+      <circle cx="650" cy="66" r="0.8" opacity="0.35"/>
+      <circle cx="734" cy="28" r="1.2" opacity="0.45"/>
+      <circle cx="806" cy="94" r="0.9" opacity="0.3"/>
+      <circle cx="882" cy="52" r="1.4" opacity="0.5"/>
+      <circle cx="962" cy="86" r="0.8" opacity="0.35"/>
+      <circle cx="1042" cy="40" r="1.1" opacity="0.45"/>
+      <circle cx="1112" cy="96" r="0.9" opacity="0.3"/>
+      <circle cx="1134" cy="148" r="1.2" opacity="0.25"/>
+      <circle cx="74" cy="142" r="0.8" opacity="0.25"/>
+      <circle cx="300" cy="150" r="0.7" opacity="0.25"/>
+      <circle cx="920" cy="140" r="0.8" opacity="0.25"/>
+    </g>
+
+    <g filter="url(#soft)" fill="#cfe8fb">
+      <ellipse cx="250" cy="206" rx="200" ry="10" opacity="0.07"/>
+      <ellipse cx="935" cy="220" rx="230" ry="12" opacity="0.08"/>
+      <ellipse cx="600" cy="246" rx="420" ry="18" opacity="0.06"/>
+    </g>
+
+    <g opacity="0.55">
+      <path d="M64 212 Q96 198 132 201 Q166 196 202 210 Q184 214 172 222 Q156 216 148 228 Q134 218 120 226 Q104 214 84 216 Z" fill="url(#islandFar)"/>
+      <g fill="#7fb6d5" opacity="0.75">
+        <rect x="126" y="190" width="2.4" height="13" rx="1"/>
+        <ellipse cx="127" cy="188" rx="9" ry="6"/>
+      </g>
+    </g>
+    <g opacity="0.4">
+      <path d="M1068 166 Q1092 157 1120 160 Q1142 158 1166 168 Q1152 172 1144 178 Q1132 172 1122 182 Q1110 172 1098 178 Q1088 170 1078 172 Z" fill="url(#islandFar)"/>
+    </g>
+
+    <g>
+      <path d="M842 194 C 868 183, 904 176, 940 174 C 960 171, 982 172, 1002 174 C 1030 171, 1066 172, 1098 178 C 1122 182, 1142 188, 1156 194 C 1138 199, 1122 202, 1108 208 L 1096 218 L 1080 228 L 1066 240 L 1050 226 L 1034 216 L 1016 212 L 1000 244 L 986 220 L 970 212 L 952 226 L 934 212 L 912 206 L 888 204 L 864 204 Z" fill="url(#island)" opacity="0.92"/>
+      <path d="M842 194 C 868 183, 904 176, 940 174 C 960 171, 982 172, 1002 174 C 1030 171, 1066 172, 1098 178 C 1122 182, 1142 188, 1156 194" fill="none" stroke="#a9d7f3" stroke-width="1.4" opacity="0.4"/>
+      <g fill="#183d58">
+        <path d="M1010 174 L1014 142 L1021 131 L1029 142 L1032 174 Z"/>
+        <path d="M996 176 L999 156 L1004 150 L1007 158 L1008 176 Z" opacity="0.85"/>
+        <rect x="1018" y="150" width="3" height="7" rx="1" fill="#8cc6e8" opacity="0.5"/>
+      </g>
+      <g fill="#1c4460">
+        <rect x="930" y="170" width="2.4" height="14"/>
+        <path d="M919 176 C 916 168 923 162 930 164 C 934 157 945 159 947 167 C 954 169 954 177 946 179 C 938 183 926 182 919 176 Z"/>
+        <rect x="1074" y="181" width="2" height="11"/>
+        <path d="M1066 184 C 1064 178 1069 173 1074 175 C 1078 170 1086 172 1087 178 C 1092 180 1091 186 1085 187 C 1079 190 1071 189 1066 184 Z"/>
+      </g>
+      <g stroke="#7fb4d2" stroke-width="1" fill="none" opacity="0.35">
+        <path d="M980 218 C 978 226, 982 232, 980 240"/>
+        <path d="M1066 238 C 1068 246, 1064 252, 1066 260"/>
+        <path d="M1096 216 C 1098 224, 1095 230, 1097 236"/>
+      </g>
+      <g fill="#2a5d7a" opacity="0.55">
+        <ellipse cx="960" cy="250" rx="6" ry="3.2"/>
+        <ellipse cx="1056" cy="262" rx="4.5" ry="2.6"/>
+        <ellipse cx="1122" cy="242" rx="3.6" ry="2.2"/>
+        <ellipse cx="922" cy="240" rx="3" ry="1.8"/>
+      </g>
+    </g>
+
+    <g>
+      <path d="M58 219 C 84 209, 116 203, 148 202 C 172 199, 204 202, 226 205 C 252 203, 282 208, 306 220 C 288 226, 272 228, 258 236 L 246 246 L 232 232 L 214 228 L 198 250 L 182 230 L 162 226 L 142 242 L 124 228 L 104 224 L 84 222 Z" fill="url(#island)" opacity="0.88"/>
+      <path d="M58 219 C 84 209, 116 203, 148 202 C 172 199, 204 202, 226 205 C 252 203, 282 208, 306 220" fill="none" stroke="#a9d7f3" stroke-width="1.2" opacity="0.32"/>
+      <g fill="#1a4060">
+        <path d="M164 204 L167 180 L172 171 L177 180 L179 204 Z" opacity="0.9"/>
+        <rect x="96" y="198" width="2.2" height="13"/>
+        <path d="M86 203 C 84 196 90 191 96 193 C 100 187 110 189 111 196 C 117 198 116 205 109 206 C 102 209 92 208 86 203 Z"/>
+        <rect x="236" y="202" width="2" height="11"/>
+        <path d="M228 207 C 226 201 231 197 236 199 C 240 194 248 196 249 202 C 254 204 253 210 247 211 C 241 213 233 212 228 207 Z"/>
+      </g>
+      <g stroke="#7fb4d2" stroke-width="1" fill="none" opacity="0.3">
+        <path d="M196 244 C 196 254, 199 258, 197 266"/>
+        <path d="M140 238 C 140 246, 138 250, 140 256"/>
+      </g>
+      <g fill="#2a5d7a" opacity="0.45">
+        <ellipse cx="86" cy="256" rx="4.5" ry="2.6"/>
+        <ellipse cx="220" cy="266" rx="5" ry="2.8"/>
+        <ellipse cx="282" cy="250" rx="3.2" ry="2"/>
+      </g>
+    </g>
+
+    <g transform="rotate(-4 600 130)">
+      <ellipse cx="600" cy="130" rx="338" ry="88" fill="none" stroke="#e0566b" stroke-width="6" opacity="0.28" filter="url(#soft)"/>
+      <ellipse cx="600" cy="130" rx="338" ry="88" fill="none" stroke="url(#ring)" stroke-width="2" pathLength="100" stroke-dasharray="76 24" stroke-dashoffset="20" stroke-linecap="round"/>
+      <ellipse cx="600" cy="130" rx="338" ry="88" fill="none" stroke="#ff9ba7" stroke-width="1.4" pathLength="100" stroke-dasharray="4 96" stroke-dashoffset="5" stroke-linecap="round" opacity="0.75"/>
+      <g fill="#ff9ba7">
+        <circle cx="912" cy="94" r="2.6" opacity="0.9"/>
+        <circle cx="928" cy="77" r="1.8" opacity="0.7"/>
+        <circle cx="938" cy="58" r="1.2" opacity="0.5"/>
+        <circle cx="290" cy="186" r="2" opacity="0.55"/>
+        <circle cx="277" cy="171" r="1.4" opacity="0.4"/>
+      </g>
+    </g>
+
+    <g filter="url(#glowName)">
+      <text x="605" y="149" text-anchor="middle" font-family="'Palatino Linotype','Book Antiqua',Palatino,'Linux Libertine O','Noto Serif','URW Palladio L',Georgia,serif" font-size="106" font-weight="600" letter-spacing="10" fill="url(#name)">evetixx</text>
+    </g>
+    <text x="600" y="200" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular','Cascadia Mono',Consolas,'Liberation Mono',monospace" font-size="23" letter-spacing="4" fill="#a9cbe4">yes i code,<tspan class="caret" fill="#ff8595">_</tspan></text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="21.5" fill="none" stroke="#8cc3e3" stroke-opacity="0.22" stroke-width="1.5"/>
+</svg>
