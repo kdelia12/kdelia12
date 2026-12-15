@@ -1,0 +1,39 @@
+name: Update Last.fm card
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - tools/update_lastfm.py
+      - .github/workflows/lastfm.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lastfm-card
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build Last.fm card
+        run: python3 tools/update_lastfm.py assets/lfm-card.svg
+
+      - name: Commit if changed
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- assets/lfm-card.svg; then
+            echo "Card unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/lfm-card.svg
+          git commit -m "Update Last.fm card [skip ci]"
+          git push
